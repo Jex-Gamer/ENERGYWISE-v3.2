@@ -1,0 +1,5 @@
+Appliance,Quantity,Rated_kWh,Data Type
+Refrigerator,1,200kWh,Estimated
+Washing Machine,1,130kWh,Manufacturer
+Microwave,1,653kWh,Manufacturer
+Television,1,395kWh,Estimated

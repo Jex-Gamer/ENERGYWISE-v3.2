@@ -1,0 +1,7 @@
+Appliance,Quantity,Rated_kWh,Data Type
+Refrigerator,1,420kWh,Manufacturer
+Clothes Washer,1,110kWh,Manufacturer
+Clothes Dryer,1,640kWh,Estimated
+Dishwasher,1,270kWh,Manufacturer
+Television,2,150kWh,Estimated
+Microwave,1,90kWh,Estimated
